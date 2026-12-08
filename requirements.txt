@@ -1,5 +1,5 @@
 certifi==2026.11.20
-coverage==7.17.5
+coverage==7.18.0
 chardet==7.7.0
 decorator==5.3.2
 idna==3.20
