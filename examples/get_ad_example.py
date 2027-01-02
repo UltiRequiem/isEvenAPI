@@ -1,4 +1,3 @@
-from is_even import adverstiment
+from is_even import advertisement
 
-
-print(adverstiment())
+print(advertisement())
